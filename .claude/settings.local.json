@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\THUC\\\\DOAN_LOGIC\\\\smart_fan\" -File | ForEach-Object { \"$\\($_.Name\\) \\($\\($_.Length\\) bytes\\)\" })",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)"
+    ]
+  }
+}
